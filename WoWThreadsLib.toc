@@ -1,0 +1,21 @@
+## Interface: 120100, 120105, 16001, 50504, 38000, 20506, 11508, 11509d
+## Title: WoWThreadsLib
+## Notes: Test suits for testing WoWThreadsLib - and embedded coroutine-based threading library for World of Warcraft addons.
+## Author: Michael T. Peterson
+## Category: Development Tools
+## IconTexture: 3528459
+## X-Website: https://github.com/mtp1032/WoWThreadsLib
+## X-Source-URL: https://github.com/mtp1032/WoWThreadsLib
+
+
+# LibStub plus The library's Lua files 
+Libs\LibStub\LibStub.lua
+Libs\Core.lua
+Libs\Locales.lua
+Libs\PostMessages.lua
+Libs\WoWThreadsLib.lua 
+
+base.lua
+localizations.lua
+CollectResults.lua
+SuiteSleep.lua
